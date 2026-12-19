@@ -1,52 +1,65 @@
 # Deckloud Calendar
 
-Independent native calendar and tasks app for Nextcloud and CalDAV servers. It shows your appointments, Nextcloud Tasks (`VTODO`), and dated Nextcloud Deck cards in one offline-first app that talks directly to your own server.
+Your appointments and tasks on iPhone, iPad, Mac, Windows and Linux, straight from the server you already use: Nextcloud, Radicale, Baïkal or another CalDAV server. Android is waiting for Google Play's review.
 
-This repository holds desktop downloads, update files, `SHA256SUMS.txt`, and the public issue tracker.
+<p align="center">
+  <img src="https://deckloud.com/og/calendar-en.png" width="720" alt="Deckloud Calendar on a Mac and an iPhone, showing a week of appointments and the month view">
+</p>
 
-## Status and downloads
+This repository holds the desktop downloads, update files, `SHA256SUMS.txt` and the public issue tracker. More at [deckloud.com/calendar](https://deckloud.com/calendar/).
 
-| Platform | Status | Download | Requirements |
+## Download
+
+| Platform | Status | Get it | Requirements |
 | --- | --- | --- | --- |
-| Mac (Apple Silicon) | Live (`v0.1.1`) | [macos-arm64-DeckloudCalendar.dmg](https://github.com/hweihwang/deckloud-calendar-releases/releases/latest/download/macos-arm64-DeckloudCalendar.dmg) | macOS 14 or later on Apple Silicon. Signed and notarized. Intel Macs are not supported. |
-| Mac (Homebrew) | Live (`v0.1.1`) | `brew install --cask hweihwang/nextcloud-deck/deckloud-calendar` | macOS 14 or later on Apple Silicon |
-| Windows | Live (`v0.1.1`) | [win-x64-DeckloudCalendar-Setup.zip](https://github.com/hweihwang/deckloud-calendar-releases/releases/latest/download/win-x64-DeckloudCalendar-Setup.zip) | Windows 11 x64. Extract and run Setup (unsigned; SmartScreen may warn). Portable zip also in Releases. Winget (`Deckloud.Calendar`) is pending review in [microsoft/winget-pkgs#505716](https://github.com/microsoft/winget-pkgs/pull/505716). |
-| Linux (Flatpak) | Live (`v0.1.1`) | `flatpak install https://deckloud.com/flatpak/com.deckloud.Calendar.flatpakref` | x86_64 and arm64. Updates via `flatpak update`. |
-| Linux x64 / arm64 | Live (`v0.1.1`) | [x64 Setup.tar.gz](https://github.com/hweihwang/deckloud-calendar-releases/releases/latest/download/linux-x64-DeckloudCalendar-Setup.tar.gz) · [arm64 Setup.tar.gz](https://github.com/hweihwang/deckloud-calendar-releases/releases/latest/download/linux-arm64-DeckloudCalendar-Setup.tar.gz) | Tested on Ubuntu 24.04. Needs GTK 3, WebKitGTK 4.1, and an unlocked Secret Service keyring. Plain `.tar.gz` archives also in Releases. |
-| iPhone and iPad | `1.0.0` waiting for Apple review | Coming soon | iOS or iPadOS 17.0 or later |
-| Android | Closed testing (day 10 of 14) | Coming soon | Google Play |
+| iPhone and iPad | Live (`1.0.0`) | [App Store](https://apps.apple.com/app/id6831930713?pt=128286558&ct=github-readme&mt=8) | iOS or iPadOS 17.0 or later |
+| Mac (Apple Silicon) | Live (`v0.2.2`) | [macos-arm64-DeckloudCalendar.dmg](https://github.com/hweihwang/deckloud-calendar-releases/releases/latest/download/macos-arm64-DeckloudCalendar.dmg) | macOS 14 or later on Apple Silicon. Signed and notarized. Intel Macs are not supported. |
+| Mac (Homebrew) | Live (`v0.2.2`) | `brew install --cask hweihwang/nextcloud-deck/deckloud-calendar` | macOS 14 or later on Apple Silicon |
+| Windows | Live (`v0.2.2`) | [win-x64-DeckloudCalendar-Setup.zip](https://github.com/hweihwang/deckloud-calendar-releases/releases/latest/download/win-x64-DeckloudCalendar-Setup.zip) | Windows 11 x64. Extract and run Setup (unsigned, so SmartScreen may warn). A portable zip is in Releases. |
+| Windows (winget) | Waiting for review | `winget install Deckloud.Calendar` once [microsoft/winget-pkgs#505716](https://github.com/microsoft/winget-pkgs/pull/505716) is merged | Windows 11 x64 |
+| Linux (Flatpak) | Live (`v0.2.2`) | `flatpak install https://deckloud.com/flatpak/com.deckloud.Calendar.flatpakref` | x86_64 and arm64. Updates with `flatpak update`. |
+| Linux x64 and arm64 | Live (`v0.2.2`) | [x64 Setup.tar.gz](https://github.com/hweihwang/deckloud-calendar-releases/releases/latest/download/linux-x64-DeckloudCalendar-Setup.tar.gz) · [arm64 Setup.tar.gz](https://github.com/hweihwang/deckloud-calendar-releases/releases/latest/download/linux-arm64-DeckloudCalendar-Setup.tar.gz) | Tested on Ubuntu 24.04. Needs GTK 3, WebKitGTK 4.1 and an unlocked Secret Service keyring. Plain `.tar.gz` archives are in Releases. |
+| Android | Waiting for Google Play's review | Coming soon | Android |
 
-Deckloud Calendar updates itself on macOS, on Windows when installed with Setup, and on Linux when run from the Linux installer's folder (Flatpak updates with `flatpak update`). Every release includes `SHA256SUMS.txt`.
+The desktop app updates itself on Mac, on Windows when installed with Setup, and on Linux when run from the installer's folder. Flatpak updates with `flatpak update`. Every release includes `SHA256SUMS.txt`.
 
 ## What it does
 
-- **Direct sync with your own server:** connects directly to Nextcloud (via browser Login Flow v2, no app password needed) or standard CalDAV servers, with no relay server and no server plugin.
-- **Appointments, tasks, and Deck cards together:** Today, list, day, 3-day, week, month, and year views; CalDAV tasks (`VTODO`) with due/start dates, priorities, tags, subtasks, and repeats; dated Nextcloud Deck cards next to your schedule, plus dragging undated Deck cards onto the week on desktop to schedule them.
-- **Built for offline and clarity:** edits queue locally when offline, conflicts show both versions so you pick what to keep, and before saving an invited event the app shows who will be notified.
-- **Desktop productivity:** collapsible sidebar, quick search (`Cmd+K` / `Ctrl+K`), menu bar and system tray next meeting with 1-click join, and deep links to open cards straight in Deckloud Desktop.
+- **Straight to your own server:** signs in to Nextcloud in your browser (Login Flow v2, no app password) or to any CalDAV server, with no Deckloud relay and nothing to install on the server.
+- **Appointments, tasks and Deck cards together:** Today, list, day, 3-day, week, month and year views; tasks (`VTODO`) with due and start dates, priorities, tags, subtasks and repeats, in the same lists Nextcloud Tasks uses; dated Nextcloud Deck cards next to your schedule.
+- **Offline first:** every change saves on your device first and uploads when you are back online. If someone edited the same item meanwhile, you keep both versions and choose.
+- **Invitations:** before saving, the app shows who a change will notify. Invite people and rooms, check free/busy times and answer invitations.
+- **Quick entry:** type an appointment the way you would say it, like "Lunch with Noah tomorrow at 12:30".
+- **On your computer:** your next meeting in the menu bar or system tray with one-click join, quick search (`Cmd+K` / `Ctrl+K`), and dragging an undated Deck card onto the week to give it a due date.
+- **On iPhone and iPad:** Home Screen widgets (iOS 17 or later), quick adding from the share sheet and Shortcuts, `.ics` import and export, backup and restore, in about 70 languages.
 
 ## Tested CalDAV servers
 
-Verified with automated create, edit, and delete tests:
-- **Passed:** Nextcloud, Radicale, Baïkal, Stalwart, DAViCal, Xandikos, and Cyrus.
-- **Not supported yet:** SOGo (existing items failed to display in tests).
-- **Not tested yet:** iCloud, Fastmail, mailbox.org, and Synology Calendar. No Google Calendar sign-in yet.
+- **Works:** Nextcloud, Radicale, Baïkal, Stalwart, DAViCal, Xandikos and Cyrus (checked with automated create, edit and delete tests).
+- **Does not work yet:** SOGo.
+- **Not tested yet:** iCloud, Fastmail and mailbox.org. Google sign-in is not available yet.
 
-## Pricing, organizations, and privacy
+Server versions and test results: [deckloud.com/caldav-calendar-desktop-mobile](https://deckloud.com/caldav-calendar-desktop-mobile/).
 
-- **Free with up to 2 accounts** (all calendar views, tasks, dated Deck cards, offline sync, local alerts, `.ics` import/export, backup and restore).
-- **Deckloud Pro** (one-time purchase on desktop) adds more accounts, saved views, templates, bulk task edits, task time planning, free-time finding, and calendar sets, and shares across Deckloud, Deckloud Calendar, and Deckloud Notes.
-- **Organizations:** reads managed offline organization licenses (from Deckloud Calendar's policy or Deckloud's shared policy file) with zero background billing requests to `api.deckloud.com`.
-- **Privacy:** your calendars, events, tasks, attendees, and server URLs travel directly between your computer and your server. Release builds send anonymous setup, usage, and error reports that never include titles, locations, attendees, or server addresses, and can be switched off anytime in **Settings > Privacy** or via MDM.
+## Free, Pro and organizations
+
+- **Free with up to two accounts:** every calendar view, tasks, dated Deck cards, offline sync, reminders, `.ics` import and export, backup and restore.
+- **Pro** adds more accounts, saved views, templates, bulk task edits, time planning for tasks and calendar sets, plus the week and month widgets on iPhone and iPad.
+- **Prices:** on iPhone and iPad, $39 once, $29 a year or $9 a month (US prices). On Mac, Windows and Linux, one €19 payment (VAT included) unlocks Pro for Deckloud, Deckloud Calendar and Deckloud Notes together on up to two computers. Pro bought on iPhone, iPad or Android counts on your computers too.
+- **Organizations:** one yearly Deckloud license for your Nextcloud server covers Deckloud, Deckloud Calendar and Deckloud Notes for your members, with nothing installed on your server. On Mac, Windows and Linux, the desktop app also reads an offline license from your MDM or policy file, with no license traffic to Deckloud. See [deckloud.com/business](https://deckloud.com/business/).
+
+## Privacy
+
+Your calendars, events, tasks, attendees and server addresses go directly between your device and your server. Deckloud never receives them. Release builds send anonymous crash and usage reports to PostHog that never include titles, locations, attendees or server addresses; you can turn them off in **Settings > Privacy**, and your organization can turn them off on devices it manages. Details in section 3 of the [privacy policy](https://deckloud.com/privacy/#calendar).
 
 ## Other Deckloud apps
 
 - [Deckloud](https://deckloud.com) for Nextcloud Deck ([desktop releases](https://github.com/hweihwang/nextcloud-deck-desktop-releases))
-- [Deckloud Notes](https://deckloud.com/notes/) for Nextcloud Notes ([desktop releases](https://github.com/hweihwang/deckloud-notes-releases))
-- [Homebrew tap](https://github.com/hweihwang/homebrew-nextcloud-deck) for installing all three Mac apps
+- [Deckloud Notes](https://deckloud.com/notes/) for your notes from Nextcloud ([desktop releases](https://github.com/hweihwang/deckloud-notes-releases))
+- [Homebrew tap](https://github.com/hweihwang/homebrew-nextcloud-deck) for all three Mac apps
 
 ## Source code and support
 
-Deckloud Calendar is closed source; this repository holds releases, checksums, and issues. If your CalDAV server or reverse proxy hits an edge case, please [open an issue](https://github.com/hweihwang/deckloud-calendar-releases/issues) or email [support@deckloud.com](mailto:support@deckloud.com).
+Deckloud Calendar is closed source; this repository holds releases, checksums and issues. If your CalDAV server or reverse proxy hits an edge case, please [open an issue](https://github.com/hweihwang/deckloud-calendar-releases/issues) or email [support@deckloud.com](mailto:support@deckloud.com).
 
 Deckloud is an independent personal project by Hoang Pham and is not affiliated with Nextcloud GmbH.
