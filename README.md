@@ -3,7 +3,10 @@
 Your appointments and tasks on iPhone, iPad, Mac, Windows and Linux, straight from the server you already use: Nextcloud, Radicale, Baïkal or another CalDAV server. Android is waiting for Google Play's review.
 
 <p align="center">
-  <img src="https://deckloud.com/og/calendar-en.png" width="720" alt="Deckloud Calendar on a Mac and an iPhone, showing a week of appointments and the month view">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/hero-dark.png">
+    <img src=".github/assets/hero-light.png" width="960" alt="Deckloud Calendar on a Mac and an iPhone, showing a week of appointments and the month view">
+  </picture>
 </p>
 
 This repository holds the desktop downloads, update files, `SHA256SUMS.txt` and the public issue tracker. More at [deckloud.com/calendar](https://deckloud.com/calendar/).
@@ -13,12 +16,12 @@ This repository holds the desktop downloads, update files, `SHA256SUMS.txt` and 
 | Platform | Status | Get it | Requirements |
 | --- | --- | --- | --- |
 | iPhone and iPad | Live (`1.0.0`) | [App Store](https://apps.apple.com/app/id6831930713?pt=128286558&ct=github-readme&mt=8) | iOS or iPadOS 17.0 or later |
-| Mac (Apple Silicon) | Live (`v0.2.2`) | [macos-arm64-DeckloudCalendar.dmg](https://github.com/hweihwang/deckloud-calendar-releases/releases/latest/download/macos-arm64-DeckloudCalendar.dmg) | macOS 14 or later on Apple Silicon. Signed and notarized. Intel Macs are not supported. |
-| Mac (Homebrew) | Live (`v0.2.2`) | `brew install --cask hweihwang/nextcloud-deck/deckloud-calendar` | macOS 14 or later on Apple Silicon |
-| Windows | Live (`v0.2.2`) | [win-x64-DeckloudCalendar-Setup.zip](https://github.com/hweihwang/deckloud-calendar-releases/releases/latest/download/win-x64-DeckloudCalendar-Setup.zip) | Windows 11 x64. Extract and run Setup (unsigned, so SmartScreen may warn). A portable zip is in Releases. |
+| Mac (Apple Silicon) | Live (`v0.2.3`) | [macos-arm64-DeckloudCalendar.dmg](https://github.com/hweihwang/deckloud-calendar-releases/releases/latest/download/macos-arm64-DeckloudCalendar.dmg) | macOS 14 or later on Apple Silicon. Signed and notarized. Intel Macs are not supported. |
+| Mac (Homebrew) | Live (`v0.2.3`) | `brew install --cask hweihwang/nextcloud-deck/deckloud-calendar` | macOS 14 or later on Apple Silicon |
+| Windows | Live (`v0.2.3`) | [win-x64-DeckloudCalendar-Setup.zip](https://github.com/hweihwang/deckloud-calendar-releases/releases/latest/download/win-x64-DeckloudCalendar-Setup.zip) | Windows 11 x64. Extract and run Setup (unsigned, so SmartScreen may warn). A portable zip is in Releases. |
 | Windows (winget) | Waiting for review | `winget install Deckloud.Calendar` once [microsoft/winget-pkgs#505716](https://github.com/microsoft/winget-pkgs/pull/505716) is merged | Windows 11 x64 |
-| Linux (Flatpak) | Live (`v0.2.2`) | `flatpak install https://deckloud.com/flatpak/com.deckloud.Calendar.flatpakref` | x86_64 and arm64. Updates with `flatpak update`. |
-| Linux x64 and arm64 | Live (`v0.2.2`) | [x64 Setup.tar.gz](https://github.com/hweihwang/deckloud-calendar-releases/releases/latest/download/linux-x64-DeckloudCalendar-Setup.tar.gz) · [arm64 Setup.tar.gz](https://github.com/hweihwang/deckloud-calendar-releases/releases/latest/download/linux-arm64-DeckloudCalendar-Setup.tar.gz) | Tested on Ubuntu 24.04. Needs GTK 3, WebKitGTK 4.1 and an unlocked Secret Service keyring. Plain `.tar.gz` archives are in Releases. |
+| Linux (Flatpak) | Live (`v0.2.3`) | `flatpak install https://deckloud.com/flatpak/com.deckloud.Calendar.flatpakref` | x86_64 and arm64. Updates with `flatpak update`. |
+| Linux x64 and arm64 | Live (`v0.2.3`) | [x64 Setup.tar.gz](https://github.com/hweihwang/deckloud-calendar-releases/releases/latest/download/linux-x64-DeckloudCalendar-Setup.tar.gz) · [arm64 Setup.tar.gz](https://github.com/hweihwang/deckloud-calendar-releases/releases/latest/download/linux-arm64-DeckloudCalendar-Setup.tar.gz) | Tested on Ubuntu 24.04. Needs GTK 3, WebKitGTK 4.1 and an unlocked Secret Service keyring. Plain `.tar.gz` archives are in Releases. |
 | Android | Waiting for Google Play's review | Coming soon | Android |
 
 The desktop app updates itself on Mac, on Windows when installed with Setup, and on Linux when run from the installer's folder. Flatpak updates with `flatpak update`. Every release includes `SHA256SUMS.txt`.
