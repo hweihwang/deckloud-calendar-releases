@@ -22,7 +22,7 @@ Desktop: Nextcloud, Radicale, Baïkal, Stalwart, DAViCal, Xandikos, Cyrus, SOGo.
 
 Works offline, imports and exports `.ics`, and shows before saving who gets an email. If an event changes in two places, both versions stay and you choose.
 
-Free for up to two accounts. Bought inside the app (paid once, VAT included, for up to two computers), Pro for one app is €39, and Pro for all three apps (Deckloud, Deckloud Calendar and Deckloud Notes) is €59 through 19 March 2027 and €79 from 20 March 2027 ([pricing](https://deckloud.com/pricing/)).
+Free for up to two accounts. Paid once (VAT included, no subscription, up to 2 computers and 5 Android phones or tablets): Pro for one app €39, or Pro for all three apps (with Deckloud and Notes) €59 through 19 March 2027 and €79 from 20 March 2027 ([pricing](https://deckloud.com/pricing/)).
 
 ## Install
 
