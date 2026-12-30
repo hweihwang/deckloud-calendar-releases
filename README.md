@@ -1,6 +1,8 @@
 # Deckloud Calendar
 
-Deckloud Calendar opens calendars and tasks from Nextcloud and other CalDAV servers, plus dated Nextcloud Deck cards, on Mac, Windows, Linux, iPhone, iPad, and Android. This repository has downloads and issues, not source code. The app is not open source.
+Deckloud Calendar is an independent calendar app in its own window, not made by Google or Nextcloud GmbH. It works with Google Calendar, Nextcloud, and other CalDAV servers, or without an account. It runs on Windows 11 (x64), Apple Silicon Macs (macOS 14 or later), Linux, iPhone, iPad, and Android.
+
+This repository is for downloads and issues only. The app is not open source, and there is no source code here.
 
 | | |
 | --- | --- |
@@ -16,13 +18,34 @@ Deckloud Calendar opens calendars and tasks from Nextcloud and other CalDAV serv
   <img src=".github/assets/hero-light.png" width="960" alt="Deckloud Calendar on a computer">
 </picture>
 
-## Servers and features
+## Google Calendar on a computer
 
-Desktop: Nextcloud, Radicale, Baïkal, Stalwart, DAViCal, Xandikos, Cyrus, SOGo. Google Calendar: phones and tablets only. Untested: iCloud, Fastmail, mailbox.org, Synology. Contacts do not sync.
+Google makes no calendar app for computers. Deckloud Calendar works as a [Google Calendar desktop app](https://deckloud.com/calendar/?utm_source=github): sign in on Google's page in your browser, and your calendars load in seconds.
+
+You can view, add, edit, and delete events, online or offline. Offline changes go to Google once you reconnect. The app talks directly to Google, with no server of ours in between.
+
+Google Tasks do not appear. Calendars shared by others show up only after you tick them at `calendar.google.com/calendar/syncselect`.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/google-calendar-dark.png">
+  <img src=".github/assets/google-calendar-light.png" width="960" alt="Deckloud Calendar in the Week view for January 10 to 16, 2027, with appointments from a Google account. The left sidebar has a mini calendar and checked Work, Personal, and Family calendars, while the grid shows blue, green, and orange weekday entries including Daily standup, Sonnenhof workshop, Dentist, and Dinner with Mom and Dad.">
+</picture>
+
+## Servers
+
+**Tested:** Google Calendar, Nextcloud, Radicale, Baïkal, Stalwart, DAViCal, Xandikos, Cyrus, and SOGo.
+
+**Not tested:** iCloud, Fastmail, mailbox.org, and Synology.
+
+Nothing needs to be installed on your Nextcloud or CalDAV server. With Nextcloud and other CalDAV servers, you can also view and edit tasks. Nextcloud Deck cards with a due date appear beside your events too. Google Calendar syncs events only.
+
+Contacts do not sync.
+
+## Features and price
 
 Works offline, imports and exports `.ics`, and shows before saving who gets an email. If an event changes in two places, both versions stay and you choose.
 
-Free for up to two accounts. Paid once (VAT included, no subscription, up to 2 computers and 5 Android phones or tablets): Pro for one app €39, or Pro for all three apps (with Deckloud and Notes) €59 through 19 March 2027 and €79 from 20 March 2027 ([pricing](https://deckloud.com/pricing/)).
+Free with one account. Paid once (VAT included, no subscription, up to 2 computers and 5 Android phones or tablets): Pro for one app €39, or Pro for all three apps (with Deckloud and Notes) €59 through 19 March 2027 and €79 from 20 March 2027 ([pricing](https://deckloud.com/pricing/)).
 
 ## Install
 
