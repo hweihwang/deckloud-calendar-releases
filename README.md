@@ -20,7 +20,7 @@ This repository is for downloads and issues only. The app is not open source, an
 
 ## Google Calendar on a computer
 
-Google makes no calendar app for computers. Deckloud Calendar works as a [Google Calendar desktop app](https://deckloud.com/calendar/?utm_source=github): sign in on Google's page in your browser, and your calendars load in seconds.
+Google makes no calendar app for computers. Deckloud Calendar works as a [Google Calendar desktop app](https://deckloud.com/google-calendar-desktop-app/?utm_source=github): sign in on Google's page in your browser, and your calendars load in seconds.
 
 You can view, add, edit, and delete events, online or offline. Offline changes go to Google once you reconnect. The app talks directly to Google, with no server of ours in between.
 
