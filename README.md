@@ -12,6 +12,7 @@ This repository is for downloads and issues only. The app is not open source, an
 | Windows x64 | [win-x64-DeckloudCalendar-Setup.zip](https://github.com/hweihwang/deckloud-calendar-releases/releases/latest/download/win-x64-DeckloudCalendar-Setup.zip) |
 | Linux x64 | [linux-x64-DeckloudCalendar-Setup.tar.gz](https://github.com/hweihwang/deckloud-calendar-releases/releases/latest/download/linux-x64-DeckloudCalendar-Setup.tar.gz) |
 | Linux ARM64 | [linux-arm64-DeckloudCalendar-Setup.tar.gz](https://github.com/hweihwang/deckloud-calendar-releases/releases/latest/download/linux-arm64-DeckloudCalendar-Setup.tar.gz) |
+| Windows (winget) | `winget install Deckloud.Calendar` |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/hero-dark.png">
@@ -45,7 +46,7 @@ Contacts do not sync.
 
 Works offline, imports and exports `.ics`, and shows before saving who gets an email. If an event changes in two places, both versions stay and you choose.
 
-Free with one account. Paid once (VAT included, no subscription, up to 2 computers and 5 Android phones or tablets): Pro for one app €39, or Pro for all three apps (with Deckloud and Notes) €59 through 19 March 2027 and €79 from 20 March 2027 ([pricing](https://deckloud.com/pricing/)).
+Free with one account. Paid once, VAT included, no subscription: every computer with Nextcloud (2 without) and 5 Android devices. [Pro](https://deckloud.com/pricing/) for one app €39; all apps (Deckloud, Notes, up to 4 people at home on computers) €59 through 19 March 2027, €79 after.
 
 ## Install
 
